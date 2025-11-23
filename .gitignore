@@ -1,0 +1,10 @@
+.env 
+venv/
+__pycache__/
+.env
+uploads/
+venv/
+__pycache__/
+.env
+static/images/background.mp4
+static/videos/background.mp4
